@@ -18,3 +18,6 @@
 
  IMPORTANT : 
   TLS - not working in LAN domain based on IP address.
+
+ !
+  https://trac.pjsip.org/repos/wiki/TLS
